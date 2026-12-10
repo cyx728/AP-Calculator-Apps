@@ -1,0 +1,12 @@
+* text=auto
+*.py text eol=lf
+*.lua text eol=lf
+*.ppl text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.hpapp binary
+*.hpappnote binary
+*.hpappprgm binary
+*.tns binary
+*.png binary

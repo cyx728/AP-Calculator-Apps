@@ -1,0 +1,19 @@
+#PYTHON START()
+import bc_ui
+bc_ui.run(0)
+#END
+
+#PYTHON Symb()
+import bc_ui
+bc_ui.run(0)
+#END
+
+#PYTHON Num()
+import bc_ui
+bc_ui.run(1)
+#END
+
+#PYTHON Plot()
+import bc_ui
+bc_ui.run(2)
+#END

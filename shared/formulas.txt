@@ -1,0 +1,217 @@
+# Expressions between dollar signs are mathematical typesetting. One row per line.
+@@二次方程与距离
+$ax^2+bx+c=0,\quad a\ne0$
+$x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}$
+$d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$
+@@圆与椭圆
+中心为 $(h,k)$。
+圆　$(x-h)^2+(y-k)^2=r^2$
+椭圆　$\frac{(x-h)^2}{a^2}+\frac{(y-k)^2}{b^2}=1$
+$a,b$ 是两个半轴长。
+@@常见平面面积
+梯形　$A=\frac{(a+b)h}{2}$　　 平行四边形　$A=bh$
+等边三角形　$A=\frac{\sqrt{3}}{4}s^2$
+圆　$A=\pi r^2,\quad C=2\pi r$
+@@常见立体
+球　$V=\frac{4}{3}\pi r^3,\quad S=4\pi r^2$
+圆柱　$V=\pi r^2h$　 侧面积 $2\pi rh$
+圆锥　$V=\frac{1}{3}\pi r^2h$　 侧面积 $\pi r\sqrt{r^2+h^2}$
+总表面积等于侧面积与各底面积之和。
+@@平方关系
+$\sin^2 x+\cos^2 x=1$
+$1+\tan^2x=\sec^2x$
+$1+\cot^2x=\csc^2x$
+@@倍角与降幂
+$\sin(2x)=2\sin x\cos x$
+$\cos(2x)=1-2\sin^2x=2\cos^2x-1$
+$\sin^2x=\frac{1-\cos(2x)}{2},\quad \cos^2x=\frac{1+\cos(2x)}{2}$
+@@基本极限
+$\lim_{x\to0}\frac{\sin x}{x}=1,\quad\lim_{x\to0}\frac{\cos x-1}{x}=0$
+$\lim_{x\to0}\frac{e^x-1}{x}=1,\quad\lim_{x\to0}(1+x)^{1/x}=e$
+$\lim_{x\to\infty}(1+\frac1x)^x=e$　　三角极限用弧度。
+@@洛必达法则
+对 $0/0$ 或 $\infty/\infty$ 型，去心邻域内可导且 $g'\ne0$。
+$\lim_{x\to c}\frac{f(x)}{g(x)}=\lim_{x\to c}\frac{f'(x)}{g'(x)}$
+右侧须有有限或无穷极限。其他未定式先改写。
+@@定义与四则运算
+$f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}h$
+$(u\pm v)'=u'\pm v',\quad (uv)'=u'v+uv'$
+$(u/v)'=\frac{u'v-uv'}{v^2},\quad v\ne0$
+@@链式法则与反函数
+$(f\circ g)'(x)=f'(g(x))g'(x)$
+$(f^{-1})'(f(x))=\frac1{f'(x)},\quad f'(x)\ne0$
+切线　$y=f(c)+f'(c)(x-c)$
+@@幂、指数与对数
+$(x^n)'=nx^{n-1},\quad (e^x)'=e^x$
+$(a^x)'=a^x\ln a,\quad a>0$
+$(\ln x)'=\frac1x,\quad x>0$
+@@三角函数导数
+$(\sin x)'=\cos x,\quad(\cos x)'=-\sin x$
+$(\tan x)'=\sec^2x,\quad(\cot x)'=-\csc^2x$
+$(\sec x)'=\sec x\tan x,\quad(\csc x)'=-\csc x\cot x$
+@@反三角函数导数
+$(\arcsin x)'=\frac1{\sqrt{1-x^2}},\quad(\arccos x)'=\frac{-1}{\sqrt{1-x^2}}$
+前两式要求 $|x|<1$。
+$(\arctan x)'=\frac1{1+x^2},\quad(\mathrm{arcsec}\ x)'=\frac1{|x|\sqrt{x^2-1}}$
+反正割导数要求 $|x|>1$。
+@@幂、指数与对数的积分
+$\int x^n\,dx=\frac{x^{n+1}}{n+1}+C,\quad n\ne-1$
+$\int dx/x=\ln|x|+C,\quad\int e^x\,dx=e^x+C$
+$\int a^x\,dx=\frac{a^x}{\ln a}+C,\quad a>0,\ a\ne1$
+@@三角函数的积分
+$\int\sin x\,dx=-\cos x+C,\quad\int\cos x\,dx=\sin x+C$
+$\int\sec^2x\,dx=\tan x+C,\quad\int\csc^2x\,dx=-\cot x+C$
+$\int\sec x\tan x\,dx=\sec x+C$
+$\int\csc x\cot x\,dx=-\csc x+C$
+@@对数型原函数
+$\int\tan x\,dx=-\ln|\cos x|+C,\quad\int\cot x\,dx=\ln|\sin x|+C$
+$\int\sec x\,dx=\ln|\sec x+\tan x|+C$
+$\int\csc x\,dx=\ln|\csc x-\cot x|+C$
+$\int\ln x\,dx=x\ln x-x+C,\quad x>0$
+@@反三角型原函数
+$\int\frac{dx}{\sqrt{a^2-x^2}}=\arcsin(x/a)+C$
+$\int\frac{dx}{a^2+x^2}=\frac1a\arctan(x/a)+C$
+$\int\frac{dx}{x\sqrt{x^2-a^2}}=\frac1a\arccos(a/|x|)+C$
+取 $a>0$，第三式还要求 $|x|>a$。
+@@换元与分部积分
+$u=g(x),\quad du=g'(x)\,dx$
+$\int_a^b f(g(x))g'(x)\,dx=\int_{g(a)}^{g(b)}f(u)\,du$
+$\int u\,dv=uv-\int v\,du$
+$\int\sin^2x\,dx=\frac{x}{2}-\frac{\sin(2x)}4+C$
+@@微积分基本定理
+若 $f$ 连续，且 $F'=f$，则
+$\int_a^b f(x)\,dx=F(b)-F(a)$
+$\frac{d}{dx}\int_a^{u(x)}f(t)\,dt=f(u(x))u'(x)$
+@@表格估算
+每段宽度 $h_i=x_{i+1}-x_i$ 各自计算。
+$L=\sum_i h_i f(x_i),\qquad R=\sum_i h_i f(x_{i+1})$
+$T=\sum_i\frac{h_i}{2}[f(x_i)+f(x_{i+1})]=\frac{L+R}{2}$
+@@平均值与中值定理
+$\bar f=\frac1{b-a}\int_a^b f(x)\,dx,\quad a<b$
+连续函数在区间内某点取到该平均值。
+若还在开区间可导，则存在 $c\in(a,b)$ 满足
+$f'(c)=\frac{f(b)-f(a)}{b-a}$
+@@曲线间面积
+$A=\int_a^b |f(x)-g(x)|\,dx$
+按 $x$ 积分取上减下，按 $y$ 积分取右减左。
+在边界相交或表达式改变处拆分区间。
+@@旋转体与截面积
+$V=\int_a^b A(x)\,dx$
+圆盘 $A=\pi R^2$　 圆环 $A=\pi(R^2-r^2),\ R\geq r\geq0$
+宽为 $w$，正方形 $w^2$，直径为 $w$ 的半圆 $\pi w^2/8$。
+直角边为 $w$ 的等腰直角三角形面积 $w^2/2$。
+@@位移与路程
+$\Delta s=\int_a^b v(t)\,dt,\quad D=\int_a^b |v(t)|\,dt,\quad a<b$
+平面速率　$|\mathbf{v}(t)|=\sqrt{v_x(t)^2+v_y(t)^2}$
+$\mathbf{r}(b)=\mathbf{r}(a)+\int_a^b\mathbf{v}(t)\,dt$
+@@收入、成本与净变化
+收入 $R=pq$，利润 $P=R-C$。
+边际收入、成本和利润依次为 $R',C',P'$。
+$Q(b)=Q(a)+\int_a^b Q'(t)\,dt$
+@@指数增长与衰减
+$y'=ky,\quad y(t)=y_0e^{kt}$
+倍增时间 $\frac{\ln2}{k}$，其中 $k>0$。
+半衰期 $\frac{\ln2}{|k|}$，其中 $k<0$。
+@@逻辑斯蒂增长
+$P'=kP(1-\frac{P}{M}),\quad k>0$
+$P(t)=\frac{M}{1+Ae^{-kt}},\quad A=\frac{M}{P(0)}-1$
+当 $0<P(0)<M$ 时，在 $P=M/2$ 增长最快。
+@@参数方程的导数
+设 $x=x(t),\ y=y(t),\ x'(t)\ne0$。
+$\frac{dy}{dx}=\frac{y'(t)}{x'(t)}$
+$\frac{d^2y}{dx^2}=\frac{1}{x'(t)}\frac{d}{dt}\left(\frac{dy}{dx}\right)$
+@@向量与弧长
+$\mathbf{r}'(t)=(x'(t),y'(t))$　 向量按分量求导和积分。
+$L=\int_a^b\sqrt{(x'(t))^2+(y'(t))^2}\,dt$
+$L=\int_a^b\sqrt{1+(f'(x))^2}\,dx$
+@@扇形与两曲线面积
+单曲线　$A=\frac12\int_a^b r(\theta)^2\,d\theta$
+双曲线　$A=\frac12\int_a^b(R(\theta)^2-r(\theta)^2)\,d\theta$
+弧度制。两半径非负且 $R\geq r$，区域只描一遍。
+内外边界互换时，在交点处分段。
+@@坐标与切线斜率
+$x=r\cos\theta,\quad y=r\sin\theta$
+$\frac{dy}{dx}=\frac{r'\sin\theta+r\cos\theta}{r'\cos\theta-r\sin\theta}$
+$r'=dr/d\theta$，分母非零时斜率存在。
+@@极坐标弧长
+$L=\int_a^b\sqrt{r(\theta)^2+\left(\frac{dr}{d\theta}\right)^2}\,d\theta$
+取能把目标弧描一遍的角度区间 $[a,b]$。
+@@几何级数
+$S_n=\frac{a(1-r^n)}{1-r}$，公比 $r\ne1$。若 $r=1$，$S_n=na$。
+$\sum_{k=0}^{\infty}ar^k=\frac{a}{1-r},\quad |r|<1$
+首项非零且 $|r|\geq1$ 时发散。
+@@p 级数与调和级数
+$\sum_{n=1}^{\infty}\frac1{n^p}$　 当且仅当 $p>1$ 时收敛。
+调和级数发散。交错调和级数条件收敛。
+$\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n}=\ln2$
+@@交错级数与余项
+若 $b_n$ 最终递减到零，则 $\sum(-1)^n b_n$ 收敛。
+$|S-S_n|\leq b_{n+1}$
+在项已递减的区间，用首个省略项估计误差。
+@@通项与比值
+$a_n$ 不趋于零，则 $\sum a_n$ 发散。
+$L=\lim_{n\to\infty}\left|\frac{a_{n+1}}{a_n}\right|$
+$L<1$ 绝对收敛，$L>1$ 或 $+\infty$ 发散。
+$L=1$ 时另选判别法。
+@@比较与极限比较
+从某项起 $0\leq a_n\leq b_n$。
+较大级数收敛，则较小级数收敛。
+较小级数发散，则较大级数发散。
+若均为正项且 $\lim a_n/b_n=L\in(0,\infty)$，则同敛散。
+@@积分判别
+从某处起 $f$ 正、连续、递减，且 $a_n=f(n)$。
+$\sum_{n=N}^{\infty} a_n\qquad\int_N^{\infty} f(x)\,dx$
+这两个表达式同敛散。
+@@指数与三角函数
+$e^x=\sum_{k=0}^{\infty}\frac{x^k}{k!}$
+$\sin x=\sum_{k=0}^{\infty}\frac{(-1)^k x^{2k+1}}{(2k+1)!}$
+$\cos x=\sum_{k=0}^{\infty}\frac{(-1)^k x^{2k}}{(2k)!}$　 均对所有实数成立。
+@@几何型展开
+$\frac1{1-x}=\sum_{k=0}^{\infty}x^k$
+$\frac1{1+x}=\sum_{k=0}^{\infty}(-1)^k x^k$
+两者都要求 $|x|<1$。
+@@对数与反正切
+$\ln(1+x)=\sum_{k=1}^{\infty}\frac{(-1)^{k-1}x^k}{k},\quad -1<x\leq1$
+$\arctan x=\sum_{k=0}^{\infty}\frac{(-1)^k x^{2k+1}}{2k+1},\quad |x|\leq1$
+@@泰勒多项式
+$P_n(x)=\sum_{k=0}^n\frac{f^{(k)}(a)}{k!}(x-a)^k$
+$f^{(k)}$ 表示 $k$ 阶导数。中心 $a=0$ 时为麦克劳林多项式。
+@@拉格朗日余项
+$R_n(x)=f(x)-P_n(x)=\frac{f^{(n+1)}(c)}{(n+1)!}(x-a)^{n+1}$
+满足定理条件时，$c$ 在 $a$ 与 $x$ 之间。
+若区间内 $|f^{(n+1)}|\leq M$，则
+$|R_n(x)|\leq \frac{M|x-a|^{n+1}}{(n+1)!}$
+@@收敛半径与端点
+$\sum_{n=0}^{\infty}c_n(x-a)^n$
+$|x-a|<R$ 绝对收敛，$|x-a|>R$ 发散。
+若 $0<R<\infty$，两端点各自代回原级数检验。
+$R=0$ 仅中心收敛，$R=\infty$ 在全实轴收敛。
+@@反正弦 asin
+主值范围 $[-\pi/2,\pi/2]$。
+$\arcsin 0=0,\quad\arcsin\frac12=\frac{\pi}{6}$
+$\arcsin\frac{\sqrt2}{2}=\frac{\pi}{4},\quad\arcsin\frac{\sqrt3}{2}=\frac{\pi}{3}$
+$\arcsin1=\frac{\pi}{2},\quad\arcsin(-x)=-\arcsin x$
+@@反余弦 acos
+主值范围 $[0,\pi]$。
+$\arccos1=0,\quad\arccos\frac{\sqrt3}{2}=\frac\pi6$
+$\arccos\frac{\sqrt2}{2}=\frac\pi4,\quad\arccos\frac12=\frac\pi3$
+$\arccos0=\frac\pi2,\quad\arccos(-x)=\pi-\arccos x$
+@@反正切 atan
+主值范围 $(-\pi/2,\pi/2)$。
+$\arctan0=0,\quad\arctan\frac{\sqrt3}{3}=\frac\pi6$
+$\arctan1=\frac\pi4,\quad\arctan\sqrt3=\frac\pi3$
+$\arctan(-x)=-\arctan x,\quad\lim_{x\to\pm\infty}\arctan x=\pm\frac\pi2$
+@@指数的特殊值
+$e^0=1,\quad e^1=e,\quad e^{-1}=\frac1e$
+$e^{\ln a}=a,\quad a>0$
+$e\approx2.718281828$
+@@对数的特殊值
+$\ln1=0,\quad\ln e=1,\quad\ln(1/e)=-1$
+$\ln(e^x)=x,\quad\log_{10}1=0,\quad\log_{10}10=1$
+@@趋于零的极限
+$\lim_{x\to0}\frac{\sin x}x=\lim_{x\to0}\frac{\tan x}x=1$
+$\lim_{x\to0}\frac{1-\cos x}{x^2}=\frac12$
+$\lim_{x\to0}\frac{e^x-1}{x}=\lim_{x\to0}\frac{\ln(1+x)}x=1$　 角度用弧度。
+@@指数型与无穷远极限
+$\lim_{x\to0}(1+x)^{1/x}=\lim_{n\to\infty}(1+1/n)^n=e$
+$\lim_{x\to\pm\infty}1/x=0,\quad\lim_{x\to+\infty}e^{-x}=0$
